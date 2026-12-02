@@ -1,16 +1,30 @@
 {
-  "static": {
-    "checks": 3394,
-    "failures": []
+  "historical_initial_site_validation": {
+    "static": {
+      "checks": 3394,
+      "failures": []
+    },
+    "offline_browser_fixture_renders": 288,
+    "http_navigation": "BLOCKED_BY_ENVIRONMENT",
+    "total_checks": 4305,
+    "failed": 0,
+    "failures": [],
+    "page_errors": [],
+    "external_requests": [],
+    "manual_screen_reader_audit": "NOT_RUN",
+    "public_pages_deployment": "PENDING",
+    "owner_legal_review": "PENDING"
   },
-  "offline_browser_fixture_renders": 288,
-  "http_navigation": "BLOCKED_BY_ENVIRONMENT",
-  "total_checks": 4305,
-  "failed": 0,
-  "failures": [],
-  "page_errors": [],
-  "external_requests": [],
-  "manual_screen_reader_audit": "NOT_RUN",
-  "public_pages_deployment": "PENDING",
-  "owner_legal_review": "PENDING"
+  "current_revision": {
+    "localized_pages": 45,
+    "private_links_removed_from_retained_pages": 45,
+    "deleted_localized_changelog_pages": 3,
+    "removed_changelog_navigation_links": 90,
+    "previous_work_sections_added": 6,
+    "sitemap_entries": 45,
+    "retained_page_reference_check": "PASS",
+    "browser_regression": "NOT_RUN",
+    "public_pages_deployment": "NOT_VERIFIED",
+    "owner_legal_review": "PENDING"
+  }
 }
