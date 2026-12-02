@@ -1,18 +1,16 @@
 {
   "static": {
-    "localized_pages": 48,
-    "html_files": 49,
-    "local_links_checked": 2641,
-    "prerequisite_lists_checked": 216,
-    "errors": []
+    "checks": 3394,
+    "failures": []
   },
-  "browser": {
-    "mode": "offline DOM fixture; no real HTTP navigation or CSP enforcement",
-    "render_checks": 480,
-    "interaction_checks": 54,
-    "errors": []
-  },
-  "public_deployment": "NOT_VERIFIED",
-  "accessibility_full_conformance": "NOT_RUN",
-  "legal_owner_review": "PENDING"
+  "offline_browser_fixture_renders": 288,
+  "http_navigation": "BLOCKED_BY_ENVIRONMENT",
+  "total_checks": 4305,
+  "failed": 0,
+  "failures": [],
+  "page_errors": [],
+  "external_requests": [],
+  "manual_screen_reader_audit": "NOT_RUN",
+  "public_pages_deployment": "PENDING",
+  "owner_legal_review": "PENDING"
 }
