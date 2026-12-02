@@ -158,5 +158,30 @@
     "browser_runtime": "NOT_RUN",
     "live_deployment": "NOT_VERIFIED",
     "scope": "Readback of three homepages, three legacy demo pages, sitemap, stylesheet, file inventory and JS."
+  },
+  "unified_site_revision": {
+    "localized_pages": 21,
+    "page_types": 7,
+    "old_localized_pages_deleted": 30,
+    "new_localized_pages": 6,
+    "static_checks": 1530,
+    "static_failures": 0,
+    "local_reference_occurrences_checked": 934,
+    "asset_checks": {
+      "exactPageInventory": true,
+      "sitemapExact": true,
+      "curriculumSearchAdapted": true,
+      "noNetworkStorageTracking": true,
+      "guideStyles": true,
+      "readmeUpdated": true,
+      "privateLinkAbsent": true
+    },
+    "reference": "Uni Lecture Tutor seven page types and menu ordering. Unpublished SET app link intentionally omitted.",
+    "curriculum_concepts_per_locale": 72,
+    "learning_tracks_per_locale": 7,
+    "learning_principles_per_locale": 10,
+    "scientific_reference_entries_per_locale": 11,
+    "browser_runtime": "NOT_RUN",
+    "live_deployment": "NOT_VERIFIED"
   }
 }

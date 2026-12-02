@@ -3,7 +3,7 @@
 Independent research-informed learning companion. Website for private 0.15.4 release candidate.
 
 ## Preview and deployment
-- 14 content page types × English, German and Arabic = 42 localized content pages, plus three legacy demo navigation pages and 404. The interactive demo is embedded in the homepage.
+- 7 content page types × English, German and Arabic = 21 localized pages, plus 404. Same navigation structure as Uni Lecture Tutor. Demo, features, labs and FAQ live on Home; curriculum and paths live in Getting started; methodology and references live in Learning science; security details live in Privacy.
 - Static HTML, CSS, JS, local logo, no dependencies or build step.
 - Preview with `python -m http.server 8000` in the repository root; visit `http://localhost:8000`.
 - GitHub Settings → Pages → Deploy from a branch → main / (root).

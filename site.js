@@ -38,7 +38,9 @@ if (menuButton && menu) {
 menuButton.addEventListener("click", () => setMenuOpen(menu.hidden));
 menu.addEventListener("click", (event) => {
   const link = event.target.closest("a[href]");
-  if (!mobile.matches || !link || link.pathname !== location.pathname || !link.hash) return;
+  if (!mobile.matches || !link || !link.hash) return;
+  const normalizePath = path => path.replace(/\/index\.html$/, '/');
+  if (normalizePath(link.pathname) !== normalizePath(location.pathname)) return;
   let destination;
   try { destination = document.getElementById(decodeURIComponent(link.hash.slice(1))); } catch { return; }
   if (!destination) return;
@@ -62,7 +64,7 @@ syncMenu();
       let count = 0;
       const q = filter.value.trim().toLocaleLowerCase();
       document.querySelectorAll('.domain').forEach(domain => {
-        const title = domain.querySelector('h2').textContent.toLocaleLowerCase();
+        const title = domain.querySelector('h2, h3').textContent.toLocaleLowerCase();
         let shown = 0;
         domain.querySelectorAll('.concept').forEach(c => {
           const match = !q || title.includes(q) || c.querySelector('summary').textContent.toLocaleLowerCase().includes(q);
@@ -97,3 +99,17 @@ syncMenu();
     });
   }
 })();
+
+// Optional explicit clipboard action; no transmission or storage by the site.
+const copyLabels = {en:["Copy prompt","Copied.","Select and copy manually."],de:["Anfrage kopieren","Kopiert.","Text bitte manuell kopieren."],ar:["نسخ الطلب","تم النسخ.","انسخ النص يدوياً."]};
+if (window.isSecureContext && navigator.clipboard) {
+  const labels = copyLabels[document.documentElement.lang] || copyLabels.en;
+  document.querySelectorAll(".prompt-list blockquote").forEach(quote => {
+    const prompt = quote.querySelector("p");
+    if (!prompt) return;
+    const button = document.createElement("button"); button.type = "button"; button.className = "copy-prompt"; button.textContent = labels[0];
+    const status = document.createElement("p"); status.className = "copy-status"; status.setAttribute("role","status");
+    button.addEventListener("click", async () => { try { await navigator.clipboard.writeText(prompt.textContent.trim()); status.textContent = labels[1]; } catch { status.textContent = labels[2]; } });
+    quote.append(button,status);
+  });
+}
