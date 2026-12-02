@@ -26,5 +26,66 @@
     "browser_regression": "NOT_RUN",
     "public_pages_deployment": "NOT_VERIFIED",
     "owner_legal_review": "PENDING"
+  },
+  "editorial_redesign": {
+    "static_checks": 399,
+    "failures": [],
+    "changed": [
+      "ar/index.html",
+      "ar/methodology.html",
+      "de/index.html",
+      "de/methodology.html",
+      "index.html",
+      "methodology.html",
+      "style.css"
+    ],
+    "contrast_pairs": [
+      {
+        "label": "light text",
+        "ratio": 14.18
+      },
+      {
+        "label": "light muted",
+        "ratio": 6.52
+      },
+      {
+        "label": "light accent",
+        "ratio": 7.29
+      },
+      {
+        "label": "light button",
+        "ratio": 7.68
+      },
+      {
+        "label": "light soft",
+        "ratio": 5.96
+      },
+      {
+        "label": "dark text",
+        "ratio": 14.43
+      },
+      {
+        "label": "dark muted",
+        "ratio": 9.56
+      },
+      {
+        "label": "dark accent",
+        "ratio": 10.31
+      },
+      {
+        "label": "dark button",
+        "ratio": 9.1
+      },
+      {
+        "label": "dark soft",
+        "ratio": 7.45
+      }
+    ],
+    "localized_pages": 45,
+    "old_javascript_unchanged": true,
+    "legal_text_unchanged": true,
+    "browser_runtime": "NOT_RUN",
+    "live_deployment": "NOT_VERIFIED",
+    "scope": "Six revised HTML documents and shared stylesheet. Contrast checks apply only to listed design token pairs, not all rendered elements."
   }
 }
