@@ -87,5 +87,28 @@
     "browser_runtime": "NOT_RUN",
     "live_deployment": "NOT_VERIFIED",
     "scope": "Six revised HTML documents and shared stylesheet. Contrast checks apply only to listed design token pairs, not all rendered elements."
+  },
+  "family_design_revision": {
+    "localized_pages": 45,
+    "static_page_checks": 1323,
+    "static_page_failures": 0,
+    "additional_asset_checks": {
+      "localizedPages": true,
+      "allExistingFilesRetained": true,
+      "noChangelog": true,
+      "noPrivateLinkInAssets": true,
+      "existingLearningInteractionsVerbatim": true,
+      "matchedBreakpoints": true,
+      "nativeMenuKeyboard": true,
+      "noNewNetworkOrStorage": true,
+      "referencePalette": true,
+      "logoChanged": true,
+      "expectedChanges": true
+    },
+    "main_content_unchanged_except_home_layout": true,
+    "reference": "Uni Lecture Tutor shared navigation, footer, theme tokens and responsive menu",
+    "legal_body_unchanged": true,
+    "browser_runtime": "NOT_RUN",
+    "live_deployment": "NOT_VERIFIED"
   }
 }

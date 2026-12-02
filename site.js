@@ -1,19 +1,60 @@
 "use strict";
+const themeButton = document.querySelector("[data-theme-toggle]");
+const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+const root = document.documentElement;
+
+function updateThemeButton() {
+  const dark = root.dataset.theme ? root.dataset.theme === "dark" : systemTheme.matches;
+  themeButton.setAttribute("aria-pressed", String(dark));
+}
+
+if (themeButton) {
+  themeButton.addEventListener("click", () => {
+  root.dataset.theme = themeButton.getAttribute("aria-pressed") === "true" ? "light" : "dark";
+  updateThemeButton();
+});
+systemTheme.addEventListener("change", updateThemeButton);
+updateThemeButton();
+themeButton.hidden = false;
+}
+
+const menuButton = document.querySelector("[data-menu-toggle]");
+const menu = menuButton && document.getElementById(menuButton.getAttribute("aria-controls"));
+const mobile = matchMedia("(max-width: 70rem)");
+
+function setMenuOpen(open) {
+  menu.hidden = mobile.matches && !open;
+  menuButton.setAttribute("aria-expanded", String(mobile.matches && open));
+}
+
+function syncMenu() {
+  const focusInMenu = menu.contains(document.activeElement);
+  menuButton.hidden = !mobile.matches;
+  setMenuOpen(false);
+  if (mobile.matches && focusInMenu) menuButton.focus();
+}
+
+if (menuButton && menu) {
+menuButton.addEventListener("click", () => setMenuOpen(menu.hidden));
+menu.addEventListener("click", (event) => {
+  const link = event.target.closest("a[href]");
+  if (!mobile.matches || !link || link.pathname !== location.pathname || !link.hash) return;
+  let destination;
+  try { destination = document.getElementById(decodeURIComponent(link.hash.slice(1))); } catch { return; }
+  if (!destination) return;
+  setMenuOpen(false);
+  destination.focus({ preventScroll: true });
+});
+document.querySelector(".site-header")?.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || menuButton.getAttribute("aria-expanded") !== "true") return;
+  setMenuOpen(false);
+  menuButton.focus();
+});
+mobile.addEventListener("change", syncMenu);
+syncMenu();
+}
+
 (() => {
-  const root = document.documentElement;
-  const theme = document.querySelector('#theme');
-  const system = window.matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : system.matches;
-  if (theme) {
-    const update = () => { theme.textContent = isDark() ? '☀' : '◐'; theme.setAttribute('aria-pressed', String(isDark())); };
-    theme.addEventListener('click', () => { root.dataset.theme = isDark() ? 'light' : 'dark'; update(); });
-    system.addEventListener('change', update); update();
-  }
-  const menu = document.querySelector('.nav-more');
-  if (menu) {
-    document.addEventListener('keydown', e => { if(e.key === 'Escape' && menu.open) {menu.open = false; menu.querySelector('summary').focus();} });
-    document.addEventListener('click', e => { if(menu.open && !menu.contains(e.target)) menu.open = false; });
-  }
   const filter = document.querySelector('#search');
   if (filter) {
     const status = document.querySelector('#count');
