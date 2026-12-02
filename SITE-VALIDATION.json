@@ -1,0 +1,18 @@
+{
+  "static": {
+    "localized_pages": 48,
+    "html_files": 49,
+    "local_links_checked": 2641,
+    "prerequisite_lists_checked": 216,
+    "errors": []
+  },
+  "browser": {
+    "mode": "offline DOM fixture; no real HTTP navigation or CSP enforcement",
+    "render_checks": 480,
+    "interaction_checks": 54,
+    "errors": []
+  },
+  "public_deployment": "NOT_VERIFIED",
+  "accessibility_full_conformance": "NOT_RUN",
+  "legal_owner_review": "PENDING"
+}
