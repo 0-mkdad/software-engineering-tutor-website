@@ -146,5 +146,17 @@
     },
     "cache_busting": "20261202-2",
     "live_deployment": "NOT_VERIFIED"
+  },
+  "home_demo_revision": {
+    "static_checks": 35,
+    "failures": [],
+    "home_demo_locales": 3,
+    "form_markup_preserved": true,
+    "existing_js_unchanged": true,
+    "content_pages": 42,
+    "legacy_demo_navigation_pages": 3,
+    "browser_runtime": "NOT_RUN",
+    "live_deployment": "NOT_VERIFIED",
+    "scope": "Readback of three homepages, three legacy demo pages, sitemap, stylesheet, file inventory and JS."
   }
 }

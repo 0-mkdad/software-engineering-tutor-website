@@ -3,7 +3,7 @@
 Independent research-informed learning companion. Website for private 0.15.4 release candidate.
 
 ## Preview and deployment
-- 15 page types × English, German and Arabic = 45 localized pages, plus 404.
+- 14 content page types × English, German and Arabic = 42 localized content pages, plus three legacy demo navigation pages and 404. The interactive demo is embedded in the homepage.
 - Static HTML, CSS, JS, local logo, no dependencies or build step.
 - Preview with `python -m http.server 8000` in the repository root; visit `http://localhost:8000`.
 - GitHub Settings → Pages → Deploy from a branch → main / (root).
