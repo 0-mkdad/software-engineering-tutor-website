@@ -261,7 +261,7 @@ html[lang=ar] h2,html[lang=ar] h3{line-height:1.6}
 .curriculum-list>a{grid-template-columns:38px minmax(0,1fr) 22px;text-decoration:none;color:var(--ink)}
 .curriculum-list>a:hover h3{text-decoration:underline;color:var(--accent)}
 .list-arrow{font-size:1.1rem;color:var(--teal)}
-.research-feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:38px;margin-block:48px;background:var(--soft);border:1px solid var(--line)}
+.research-feature{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;padding:38px;margin-block:48px;background:var(--soft);border:1px solid var(--line)}
 .research-feature aside{border-inline-start:1px solid var(--line);padding-inline-start:28px;align-self:center}
 .research-feature .research-note{font-size:.95rem;color:var(--ink)}
 .research-feature ul{padding-inline-start:18px;margin-block:16px 0;color:var(--muted);font-size:.82rem}
@@ -504,8 +504,8 @@ html[lang=ar] .editorial-home .section-intro h2,html[lang=ar] .editorial-home .r
 .curriculum-list>a{grid-template-columns:2.25rem minmax(0,1fr) 1.25rem}
 .learning-sequence h3,.curriculum-list h3{font-size:1.05rem}
 .sequence-no{font:1.125rem/1.25 Georgia,serif;color:var(--accent)}
-.editorial-home .research-feature{margin:0;padding:0;border:0;background:transparent;gap:clamp(1.5rem,4vw,3rem)}
-.research-feature aside{background:var(--surface);padding:var(--card-space);border:1px solid var(--line);border-radius:var(--radius-md)}
+.editorial-home .research-feature{margin-block:0;margin-inline:auto;padding:0;border:0;background:transparent;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.research-feature aside{background:var(--surface);padding:var(--card-space);border:1px solid var(--line);border-radius:var(--radius-md);align-self:start}
 .editorial-home .release-note{margin:0;padding:0}
 @media(max-width:64rem){
 .editorial-home .intro{grid-template-columns:minmax(0,1fr);gap:var(--space-8)}
@@ -632,3 +632,20 @@ html[lang=ar] .editorial-home .home-end-section>h2{letter-spacing:normal;line-he
 .copy-status{color:var(--muted);font-size:.85rem}
 .copy-status:empty{display:none}
 @media(max-width:43rem){.guide-steps>li{grid-template-columns:1.75rem minmax(0,1fr);column-gap:var(--space-2)}.guide-block{margin-block-start:var(--space-6)}}
+
+
+/* Homepage FAQ: match Uni Lecture Tutor's editorial accordion. */
+.editorial-home #previous-work{border-block-end:0}
+.editorial-home .home-faq{padding-block:var(--section-space);border-block-start:1px solid var(--line)}
+.home-faq .editorial-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.home-faq .section-intro{display:grid;align-content:start;gap:var(--space-3);min-inline-size:0}
+.editorial-home .home-faq .section-title{font-family:var(--body);font-size:clamp(1.75rem,3.2vw,2.75rem);font-weight:720;letter-spacing:-.035em;line-height:1.2;margin:0;max-width:none;overflow-wrap:break-word}
+html[dir="rtl"] .editorial-home .home-faq .section-title{line-height:1.32;font-weight:650;letter-spacing:normal}
+.home-faq .faq-list{border-block-start:1px solid var(--line);min-inline-size:0}
+.home-faq details{border-block-end:1px solid var(--line);border-radius:0;background:transparent}
+.home-faq summary{display:flex;align-items:baseline;justify-content:space-between;gap:var(--space-4);min-block-size:3.25rem;padding-block:var(--space-4);font-weight:700;list-style:none;cursor:pointer}
+.home-faq summary::-webkit-details-marker{display:none}
+.home-faq summary::after{content:"+" / "";color:var(--accent);font-size:1.25rem;line-height:1;flex:none}
+.home-faq details[open] summary::after{content:"−" / ""}
+.home-faq details p{max-inline-size:64ch;padding-block-end:var(--space-4);margin:0;color:var(--muted)}
+@media(max-width:43rem){.home-faq .editorial-grid{grid-template-columns:minmax(0,1fr);gap:var(--space-6)}}
