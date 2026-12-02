@@ -20,7 +20,7 @@ themeButton.hidden = false;
 
 const menuButton = document.querySelector("[data-menu-toggle]");
 const menu = menuButton && document.getElementById(menuButton.getAttribute("aria-controls"));
-const mobile = matchMedia("(max-width: 70rem)");
+const mobile = matchMedia("(max-width: 76rem)");
 
 function setMenuOpen(open) {
   menu.hidden = mobile.matches && !open;

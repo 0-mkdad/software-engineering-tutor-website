@@ -110,5 +110,41 @@
     "legal_body_unchanged": true,
     "browser_runtime": "NOT_RUN",
     "live_deployment": "NOT_VERIFIED"
+  },
+  "shell_repair": {
+    "localized_pages": 45,
+    "removed_legacy_selectors": 77,
+    "isolated_chromium_fixture_checks": 324,
+    "failures": 0,
+    "viewport_widths_css_px": [
+      320,
+      375,
+      430,
+      768,
+      1024,
+      1216,
+      1217,
+      1280,
+      1440,
+      1920
+    ],
+    "languages": [
+      "en",
+      "de",
+      "ar"
+    ],
+    "scope": "Isolated header and footer fixture using reference design tokens and same shell stylesheet and logo verified by checksum; full live website render not tested.",
+    "asset_checks": {
+      "expectedChanges": true,
+      "retainedFiles": true,
+      "localizedPages": true,
+      "exactTestedShell": true,
+      "exactTestedLogo": true,
+      "matchedMenuBreakpoint": true,
+      "jsOnlyBreakpointChanged": true,
+      "noChangelog": true
+    },
+    "cache_busting": "20261202-2",
+    "live_deployment": "NOT_VERIFIED"
   }
 }
